@@ -11,6 +11,12 @@ const projects = [
     tags: ["Python", "PyTorch", "XGBoost", "scikit-learn", "pandas", "Time Series"]
   },
   {
+    title: "Bar Inventory Scanner",
+    description: "Live in daily use at the bar I manage. Reads distributor invoices, matches each line item to the bar's Google Sheets inventory, and updates back stock automatically, flagging anything it can't match for review instead of guessing. Logs every delivery and nightly count with duplicate protection, then turns that history into a Streamlit dashboard: below-par alerts, days of stock left, usage per bottle, cost of product used, and delivery spend for any date range. Handles 3+ invoices a week plus nightly analytics, and was validated before launch with a simulator that replays deliveries and sales against known answers.",
+    link: "https://github.com/IsaacTsolak/invoice-scanner",
+    tags: ["Python", "pandas", "Streamlit", "Google Sheets API", "gspread"]
+  },
+  {
     title: "Solar Power Forecasting with AI",
     description: "My master's thesis at Wentworth Institute of Technology, applying ML models (XGBoost, LSTM, Random Forest, and more) to forecast solar power generation from historical output and NASA weather data. XGBoost achieved a 71.2% error reduction over baseline, with an R² of 0.987. This work became the foundation for my AAAI submission, Forecasting or Estimating?",
     link: "https://github.com/IsaacTsolak/solar-forecasting-thesis",
@@ -109,9 +115,9 @@ function App() {
           and a BA in Psychology from Boston University.
         </p>
         <p>
-          Alongside my studies, I spent half a decade in client-facing roles, most recently as
-          Head Bartender. That combination shapes how I build: technically rigorous, but always
-          with the end user in mind.
+          Alongside my studies, I spent half a decade in client-facing roles, and today I manage
+          a bar in Portland, where the inventory tool I built runs every day. That combination
+          shapes how I build: technically rigorous, but always with the end user in mind.
         </p>
       </section>
 
